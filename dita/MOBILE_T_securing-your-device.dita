@@ -3,6 +3,17 @@
 <task id="securing_your_mobile_device">
   <title>Securing Your Mobile Device</title>
   <shortdesc>Follow these steps to protect a smartphone or tablet used by NC State students, faculty, staff, and visitors from loss, unauthorized access, and common cybersecurity threats.</shortdesc>
+
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+            href="https://www.cisa.gov/secure-our-world"
+            scope="external"/>
+    <source format="html"
+            href="https://oit.ncsu.edu/cybersecurity/"
+            scope="external"/>
+  </prolog>
+
   <taskbody>
     <context>
       <p>Mobile devices can provide access to email, university services, coursework, research, personal accounts, and sensitive information. Securing the device helps protect both the information stored on it and the accounts it can access.</p>
