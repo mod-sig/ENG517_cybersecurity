@@ -3,6 +3,12 @@
 <task id="strengthening_device_security_software_hardware">
   <title>Strengthening Your Device Security with Software and Hardware Protections</title>
   <shortdesc>Follow these steps to strengthen the security of a personal or university-managed device using software protections, built-in hardware features, and safe handling practices.</shortdesc>
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+            href="https://gblogs.cisco.com/la/combining-software-and-hardware-for-better-cybersecurity/"
+            scope="external"/>
+  </prolog>
   <taskbody>
     <context>
       <p>NC State students, faculty, staff, and visitors use computers, phones, and tablets to access accounts, communicate, study, teach, conduct research, and use online services. Combining software protections with hardware security features can reduce the risk of malware, unauthorized access, and information exposure.</p>
