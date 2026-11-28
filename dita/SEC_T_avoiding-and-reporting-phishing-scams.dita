@@ -3,6 +3,17 @@
 <task id="avoiding_and_reporting_phishing_scams">
   <title>Avoiding and Reporting Phishing Scams</title>
   <shortdesc>Follow these steps to recognize suspicious messages, verify links and requests, and report suspected phishing that could affect NC State students, faculty, staff, or visitors.</shortdesc>
+
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+            href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+            scope="external"/>
+    <source format="html"
+            href="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+            scope="external"/>
+  </prolog>
+
   <taskbody>
     <context>
       <p>Phishing is an attempt to trick someone into revealing personal, financial, or login information, sending money, opening a harmful attachment, or visiting a fraudulent website. Phishing attempts may arrive through email, text messages, shared documents, social media, or calendar invitations.</p>
