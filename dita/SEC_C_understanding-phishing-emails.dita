@@ -3,6 +3,20 @@
 <concept id="understanding_phishing_emails">
   <title>Understanding Phishing Emails</title>
   <shortdesc>Understand how phishing emails imitate trusted people and organizations, how to recognize deceptive messages, and why careful verification helps protect NC State students, faculty, staff, and visitors.</shortdesc>
+
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+            href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+            scope="external"/>
+    <source format="html"
+            href="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+            scope="external"/>
+    <source format="html"
+            href="https://oit.ncsu.edu/cybersecurity/"
+            scope="external"/>
+  </prolog>
+
   <conbody>
     <section>
       <title>What is email phishing?</title>
