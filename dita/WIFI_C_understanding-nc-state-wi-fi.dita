@@ -8,6 +8,13 @@
   three wireless networks. The appropriate network depends on the user's
   university affiliation and the device being connected.</shortdesc>
 
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+      href="https://wifi.ncsu.edu/"
+      scope="external"/>
+  </prolog>
+
   <conbody>
     <section id="about-wifi"><title>About NC State's wireless networks</title> <p>NC State
     provides three wireless networks for people who need internet access on
