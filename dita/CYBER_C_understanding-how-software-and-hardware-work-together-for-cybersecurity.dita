@@ -3,6 +3,15 @@
 <concept id="understanding_software_hardware_cybersecurity">
   <title>Understanding How Software and Hardware Work Together for Cybersecurity</title>
   <shortdesc>Learn how software protections and hardware security features work together to help NC State students, faculty, staff, and visitors protect devices, accounts, and information.</shortdesc>
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+            href="https://www.cisa.gov/secure-our-world"
+            scope="external"/>
+    <source format="html"
+            href="https://oit.ncsu.edu/"
+            scope="external"/>
+  </prolog>
   <conbody>
     <section>
       <title>Why cybersecurity needs more than one layer</title>
