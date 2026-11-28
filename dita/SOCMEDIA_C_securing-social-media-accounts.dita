@@ -3,6 +3,14 @@
 <concept id="securing_social_media_accounts">
   <title>Securing Social Media Accounts</title>
   <shortdesc>Learn how NC State students, faculty, staff, and visitors can protect social media accounts, manage personal information, and recognize suspicious messages and links.</shortdesc>
+
+    <prolog>
+        <author>Josephine Roy</author>
+        <source format="html"
+                href="https://www.nicybersecuritycentre.gov.uk/social-media-how-secure-your-accounts"
+                scope="external"/>
+    </prolog>
+
   <conbody>
     <section>
       <title>Why social media security matters</title>
