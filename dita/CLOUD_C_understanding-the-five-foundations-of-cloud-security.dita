@@ -3,6 +3,14 @@
 <concept id="cloud_c_the_5_step_getting_started_guide_for_cloud_security">
   <title>Understanding the Five Foundations of Cloud Security</title>
   <shortdesc>Learn how shared responsibility, cloud resource visibility, limited access, data encryption, and ongoing monitoring help protect information stored or accessed through cloud services at NC State University.</shortdesc>
+
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+            href="https://www.qualys.com/forms/whitepapers/lp/the-5-step-getting-started-guide-for-cloud-security"
+            scope="external"/>
+  </prolog>
+
   <conbody>
     <p>Cloud services allow members of the NC State University community to store files, collaborate, use applications, and access information from different locations and devices. These services are convenient, but information stored in the cloud still requires protection. A compromised account, an overly broad sharing permission, or an exposed file can put personal, academic, or university information at risk.</p>
     <p>Students, faculty, staff, and visitors can make safer choices by understanding five foundations of cloud security. These practices complement university security requirements and the protections provided by approved cloud-service providers.</p>
