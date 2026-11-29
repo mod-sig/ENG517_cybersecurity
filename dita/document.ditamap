@@ -12,15 +12,15 @@
 
   <topicref href="index.dita"/>
 
-  <topicref href="UNITY_C_what-is-a-unity-id.dita" locktitle="yes" navtitle="Unity ID">
-    <topicref href="UNITY_T_setting-up-your-unity-account.dita"/>
-    <topicref href="UNITY_T_resetting-your-unity-password.dita"/>
+  <topicref href="UNITY_C_what-is-a-unity-id.dita" locktitle="yes" navtitle="Unity ID" audience="staff students">
+    <topicref href="UNITY_T_setting-up-your-unity-account.dita" audience="staff students"/>
+    <topicref href="UNITY_T_resetting-your-unity-password.dita" audience="staff students"/>
   </topicref>
 
-  <topicref href="MFA_C_what-is-MFA.dita" locktitle="yes" navtitle="Duo and Multifactor Authentication (MFA)">
-    <topicref href="MFA_C_what-is-duo-mobile.dita"/>
-    <topicref href="MFA_T_enrolling-in-duo-mfa.dita"/>
-    <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
+  <topicref href="MFA_C_what-is-MFA.dita" locktitle="yes" navtitle="Duo and Multifactor Authentication (MFA)" audience="staff students">
+    <topicref href="MFA_C_what-is-duo-mobile.dita" audience="staff students"/>
+    <topicref href="MFA_T_enrolling-in-duo-mfa.dita" audience="staff students"/>
+    <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita" audience="staff students"/>
   </topicref>
 
   <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita" locktitle="yes" navtitle="Wi-Fi Networks">
@@ -30,7 +30,7 @@
 
   <topicref href="VPN_C_what-is-a-vpn.dita" locktitle="yes" navtitle="Virtual Private Networks (VPNs)">
     <topicref href="VPN_C_what-is-nc-states-virtual-private-network-policy.dita"/>
-    <topicref href="VPN_T_connecting-to-the-nc-state-virtual-private-network.dita"/>
+    <topicref href="VPN_T_connecting-to-the-nc-state-virtual-private-network.dita" audience="staff students"/>
   </topicref>
 
   <topicref href="PASSWD_C_create-good-password.dita" locktitle="yes" navtitle="Passwords">
@@ -63,7 +63,7 @@
   </topicref>
 
   <topicref href="SOCENG_C_what-are-phishing-emails.dita" locktitle="yes" navtitle="Social Engineering Scams">
-    <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita"/>
+    <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita" audience="staff students"/>
     <topicref href="SOCENG_T_avoiding-and-reporting-phishing-scams.dita"/>
   </topicref>
 

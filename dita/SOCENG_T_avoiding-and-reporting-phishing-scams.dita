@@ -49,16 +49,17 @@
       <step>
         <cmd>Report suspected phishing through an appropriate channel.</cmd>
         <info>
-          <p>If you use an NC State Gmail account, you can report a suspicious email using Gmail's built-in reporting feature. On a computer, open the suspicious message, select the More option (three vertical dots), and choose <uicontrol>Report phishing</uicontrol>. Follow the current instructions in Gmail.</p>
-          <p>You can also forward suspicious university-related emails to the NC State phishing-reporting address published by the university. Do not forward the message to an unverified address. If you are unsure how to report a message, use the official NC State IT Service Portal or contact the NC State Help Desk at 919-515-4357 (919-515-HELP).</p>
-          <p>Visitors who do not have an NC State Gmail account should use the official NC State IT reporting or support channels rather than attempting to use Gmail's university-account reporting workflow.</p>
+          <p audience="staff students">See <xref href="SOCENG_T_reporting-suspected-phishing-emails.dita" scope="local">Reporting Suspected Phishing Emails</xref> for the correct procedure.</p>
+          <p audience="visitors">Contact the NC State Help Desk for the correct procedure.</p>
+          <note conref="conrefs.dita#reusable-conref-elements/help-desk-contact-info" audience="visitors"/>
         </info>
       </step>
       <step>
         <cmd>Take immediate action if you interacted with a suspicious message.</cmd>
         <info>
           <p>If you entered a password on a suspicious website, change that password immediately using the genuine service website and a trusted device. If you reused the password elsewhere, change it on those accounts as well. Review account activity and sign out of unfamiliar sessions. If you shared a multifactor authentication code, approved an unexpected sign-in, opened a harmful attachment, or provided financial information, seek assistance promptly.</p>
-          <p>If your NC State account, university information, or a university-managed device may be affected, contact NC State IT through its official support channels as soon as possible. If financial information or payment details were exposed, contact the relevant financial institution using its verified contact information.</p>
+          <p audience="staff students">If your NC State account, university information, or a university-managed device may be affected, contact NC State IT through its official support channels as soon as possible.</p>
+          <p>If financial information or payment details were exposed, contact the relevant financial institution using its verified contact information.</p>
         </info>
       </step>
     </steps>
@@ -66,7 +67,7 @@
       <p>You have checked the message for common warning signs, independently verified unexpected requests, avoided unsafe links and attachments, and reported suspected phishing through an appropriate channel. Reporting suspicious messages can help protect other members of the NC State community.</p>
     </result>
     <postreq>
-      <p>When in doubt, do not click, reply, download, pay, or provide information. Visit the official NC State website or contact a known university support channel to verify the request. Reporting suspected phishing promptly helps protect students, faculty, staff, visitors, and university resources.</p>
+      <p>When in doubt, do not click, reply, download, pay, or provide information. Visit the official NC State website or contact a known university support channel to verify the request. Reporting suspected phishing promptly helps protect students, staff, visitors, and university resources.</p>
       <note conref="conrefs.dita#reusable-conref-elements/help-desk-contact-info"/>
     </postreq>
   </taskbody>
