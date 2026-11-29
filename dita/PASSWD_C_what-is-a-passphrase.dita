@@ -13,9 +13,9 @@
     <source format="html"
       href="https://ncsu.service-now.com/kb?id=kb_article_view&amp;sysparm_article=KB0017867"
       scope="external"/>
-    <source format="html"
-      href="https://oit.ncsu.edu/it-security/password-standard"
-      scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://oit.ncsu.edu/it-security/password-standard"/>
+    </metadata>
   </prolog>
 
   <conbody>

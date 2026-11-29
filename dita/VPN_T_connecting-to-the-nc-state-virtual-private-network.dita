@@ -14,9 +14,9 @@
     <source format="html"
         href="https://oit.ncsu.edu/it-security/"
         scope="external"/>
-    <source format="html"
-        href="https://wifi.ncsu.edu/"
-        scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://wifi.ncsu.edu"/>
+    </metadata>
 </prolog>
 
   <taskbody>

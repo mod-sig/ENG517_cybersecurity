@@ -12,9 +12,9 @@
     <source format="html"
       href="https://wifi.ncsu.edu/"
       scope="external"/>
-    <source format="html"
-      href="https://cloud.securew2.com/"
-      scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://cloud.securew2.com"/>
+    </metadata>
   </prolog>
 
   <taskbody>

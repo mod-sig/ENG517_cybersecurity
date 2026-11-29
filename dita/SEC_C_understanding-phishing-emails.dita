@@ -9,12 +9,10 @@
     <source format="html"
             href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
             scope="external"/>
-    <source format="html"
-            href="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
-            scope="external"/>
-    <source format="html"
-            href="https://oit.ncsu.edu/cybersecurity/"
-            scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"/>
+      <othermeta name="tertiary-source" content="https://oit.ncsu.edu/cybersecurity/"/>
+    </metadata>
   </prolog>
 
   <conbody>

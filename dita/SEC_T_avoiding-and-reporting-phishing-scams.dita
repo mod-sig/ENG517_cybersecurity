@@ -9,9 +9,9 @@
     <source format="html"
             href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
             scope="external"/>
-    <source format="html"
-            href="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
-            scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"/>
+    </metadata>
   </prolog>
 
   <taskbody>

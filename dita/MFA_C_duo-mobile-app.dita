@@ -13,9 +13,9 @@
     <source format="html"
       href="https://ncsu.service-now.com/kb_view.do?sys_kb_id=fccdf87a836efad0f78bf1647daad3d4"
       scope="external"/>
-    <source format="html"
-      href="https://ncsu.service-now.com/kb_view.do?sys_kb_id=7e445a7f9710b9144972722f2153aff9"
-      scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://ncsu.service-now.com/kb_view.do?sys_kb_id=7e445a7f9710b9144972722f2153aff9"/>
+    </metadata>
   </prolog>
 
   <conbody>
