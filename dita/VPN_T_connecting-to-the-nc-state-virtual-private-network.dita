@@ -63,7 +63,7 @@
       </step>
 
       <step>
-        <cmd>Enter <userinput>vpn.ncsu.edu</userinput> in the connection field
+        <cmd>Enter <userinput>vpn.ncsu.edu</userinput> in the Connection field
         and select <uicontrol>Connect</uicontrol>.</cmd>
       </step>
 
@@ -71,9 +71,16 @@
         <cmd>Select the VPN group specified by NC State for your account or
         access needs.</cmd>
 
-        <info><p>If you do not know which group to select, consult the
-        university's VPN connection instructions or contact the NC State Help
-        Desk. Do not guess at a group selection.</p></info>
+        <info>
+          <p>If you do not know which group to select, consult the university's VPN connection instructions or contact the NC State Help Desk. Do not guess at a group selection.</p>
+          <fig id="fig_vpn_dialogue">
+            <title>VPN Dialogue Box</title>
+            <image href="images/VPN-dialogue.png" placement="break">
+              <alt>A VPN dialogue box that has been connected to VPN Host "vpn.ncsu.edu". There is a selection field for GROUP followed by three text fields: a Username field, a Password field, and an additional Password field. A Login box is below these fields.</alt>
+            </image>
+            <p>A dialogue box connected to <codeph>vpn.ncsu.edu</codeph>. Note: Your window may appear slightly different from the window in the image (different colors, fonts, checkboxes, etc.).</p>
+          </fig>
+        </info>
       </step>
 
       <step>
@@ -86,7 +93,7 @@
       </step>
 
       <step>
-        <cmd>Complete Duo two-factor authentication.</cmd>
+        <cmd>Complete Duo multifactor authentication.</cmd>
 
         <info><p>Follow the Duo prompt and the current NC State VPN
         instructions. The documented options include:</p> <ul>
