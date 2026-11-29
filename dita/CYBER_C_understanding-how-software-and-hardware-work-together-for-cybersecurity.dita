@@ -8,9 +8,9 @@
     <source format="html"
             href="https://www.cisa.gov/secure-our-world"
             scope="external"/>
-    <source format="html"
-            href="https://oit.ncsu.edu/"
-            scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://oit.ncsu.edu"/>
+    </metadata>
   </prolog>
   <conbody>
     <section>
