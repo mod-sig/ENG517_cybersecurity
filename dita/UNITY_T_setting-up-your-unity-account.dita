@@ -1,26 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
-<task id="UNITY_T_setting-up-your-unity-account">
-    <title>Task Title</title>
-    <shortdesc>Brief description of this task.</shortdesc>
+<task id="UNITY_T_setting-up-your-unity-account" audience="staff students">
+    <title>Setting Up Your Unity Account</title>
+
+    <shortdesc>You can use your Unity account after setting up Duo multifactor authentication (MFA), setting up your security questions, and changing your password from the default password.</shortdesc>
+
     <taskbody>
         <prereq>
-            <p>Prerequisites for this task.</p>
+            <p>You will need these items before starting:</p>
+            <ul>
+                <li>Your Unity ID (i.e., your Unity username)</li>
+                <li audience="staff">Your campus ID number (i.e., your employee ID number)</li>
+                <li audience="students">Your campus ID number (i.e., your student ID number)</li>
+                <li><p>Your default password (sometimes called a temporary password)</p>
+                    <note>
+                        Your default password is the last four digits of your campus ID number, followed by your two-digit birth month and two-digit birth day. For example, if your campus ID number ends in 6789 and your birthday is January 31st, then your default password would be 67890131.
+                    </note>
+                </li>
+                <li>At least one device that is valid to use with Duo (e.g., cell phone, tablet, or security key)</li>
+            </ul>
+            <p>For the easiest authentication experience, consider using the Duo Mobile app on your smartphone.</p>
         </prereq>
+
         <context>
-            <p>Context and background information.</p>
+            <p>Setting up your NC State Unity account for the first time is a three-part process. You cannot log in to any NC State services until you</p>
+            <ul>
+                <li>set up <xref href="MFA_T_enrolling-in-duo-mfa.dita" scope="local">Duo multifactor authentication (MFA)</xref>,</li>
+                <li>set up your security questions, and</li>
+                <li>change your password from the default value.</li>
+            </ul>
+            <note>
+                If you previously had an account with NC State and are now returning, then your password may not be the default value. Please try <xref href="UNITY_T_resetting-your-unity-password.dita" scope="local">resetting your Unity password</xref> to set a new password.  If you are unable to answer your security questions or you don't have any set up, then you should contact the NC State Help Desk.
+            </note>
         </context>
+
         <steps>
             <step>
-                <cmd>First step command.</cmd>
-                <info>Additional information about this step.</info>
+                <cmd>Go to the <uicontrol>Edit Security Questions</uicontrol> page.</cmd>
             </step>
             <step>
-                <cmd>Second step command.</cmd>
+                <cmd>Enter your Unity ID and your default password, then select <uicontrol>Login</uicontrol>.</cmd>
+            </step>
+            <step>
+                <cmd>Select <uicontrol>Get Started</uicontrol> to begin Duo setup.</cmd>
+                <info><note>
+                    Do not start the Duo setup process until you are sure you have enough time to do it in one sitting. If you exit the Duo Mobile setup without completing the following steps, then you may need to call the Help Desk to unlock your account.
+                </note></info>
+            </step>
+
+            <stepsection>Set up Duo MFA</stepsection>
+            <step>
+                <cmd>Follow the instructions at <xref href="MFA_T_enrolling-in-duo-mfa.dita" scope="local">Enrolling in Duo MFA</xref></cmd>
+                <stepresult>Once the Duo setup is complete, you will be directed to set up your security questions.</stepresult>
+            </step>
+
+            <stepsection>Set up your security questions</stepsection>
+            <step>
+                <cmd>Choose three security questions.</cmd>
+            </step>
+            <step>
+                <cmd>Set the answers to something only you know.</cmd>
+                <stepxmp>For example, someone may be able to look up addresses where you have lived. But only you might know your favorite color or food when you were a child.</stepxmp>
+            </step>
+            <step>
+                <cmd>Select <uicontrol>Submit</uicontrol>.</cmd>
+                <stepresult>An acknowledgment message will appear when you have successfully set the security questions.</stepresult>
+            </step>
+            
+            <stepsection>Change your password</stepsection>
+            <step>
+                <cmd>Go to the <xref href="https://www.ncsu.edu/password" scope="external">Password Change Form</xref>.</cmd>
+            </step>
+            <step>
+                <cmd>Enter your default password into the <uicontrol>Current Password</uicontrol> field.</cmd>
+            </step>
+            <step>
+                <cmd>Enter your new password into the <uicontrol>New Password</uicontrol> field. Reenter your new password into the <uicontrol>Confirm New Password</uicontrol> field.</cmd>
+                <info><note>
+                    See <xref href="PASSWD_T_creating-a-strong-password.dita" scope="local">Creating a Strong Password</xref> for tips about creating a password.
+                </note></info>
+            </step>
+            <step>
+                <cmd>Select <uicontrol>Submit</uicontrol>.</cmd>
+                <info>
+                    <note>
+                        You will get an acknowledgment message when you have successfully set the password.
+                    </note>
+                    <note type="warning">
+                        Do not refresh or close the page until you receive the acknowledgment message. The form may take a few minutes to process your password change.
+                    </note>
+                </info>
             </step>
         </steps>
         <result>
-            <p>Expected result after completing this task.</p>
+            <p>Once your password has been changed, please allow up to an hour for your password to be updated across all of NC State's systems. Unity services, such as MyPack Portal, will typically take less than five minutes to update, but they can still take up to an hour.</p>
         </result>
     </taskbody>
 </task>
