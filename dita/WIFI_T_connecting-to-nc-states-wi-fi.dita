@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
-"task.dtd">
-<task id="WIFI_T_connecting-to-nc-states-wi-fi">
-  <title>Connect to NC State Wi-Fi</title>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="WIFI_T_connecting-to-nc-states-wi-fi-networks">
+  <title>Connecting to NC State's Wi-Fi Networks</title>
 
   <shortdesc>Follow the instructions for your role and device to connect to
   eduroam, ncsu-guest, or the ncsu (Nomad) network on campus.</shortdesc>
@@ -31,7 +31,7 @@
     Consult the NC State wireless website for guidance about ncsu (Nomad),
     which is intended for certain devices such as gaming consoles and smart
     TVs.</p> <p>For an overview of the networks and help choosing one, see
-    <xref href="WIFI_C_understanding-nc-state-wi-fi.dita">Choose the Right NC
+    <xref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita">Choose the Right NC
     State Wi-Fi Network</xref>.</p></context>
 
     <steps>

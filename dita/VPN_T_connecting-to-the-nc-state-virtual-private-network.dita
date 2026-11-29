@@ -2,7 +2,7 @@
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
 "generalTask.dtd">
 <task id="VPN_T_connecting-to-the-nc-state-virtual-private-network">
-  <title>Connect to the NC State VPN</title>
+  <title>Connecting to the NC State Virtual Private Network (VPN)</title>
 
   <shortdesc>Approved NC State faculty, staff, and students can connect to the
   university's remote-access VPN using Cisco Secure Client, their Unity

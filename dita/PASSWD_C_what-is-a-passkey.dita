@@ -4,7 +4,7 @@
 <concept id="PASSWD_C_what-is-a-passkey">
   <title>What is a Passkey?</title>
 
-  <shortdesc>Describes passkeys as a form of cryptography that increases
+  <shortdesc>Passkeys are a form of cryptography that increases
   online security without using a password.</shortdesc>
 
   <prolog>

@@ -2,7 +2,7 @@
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
 "concept.dtd">
 <concept id="PASSWD_C_what-is-a-passphrase">
-  <title>What Is a Passphrase?</title>
+  <title>What is a Passphrase?</title>
 
   <shortdesc>A passphrase is a series of words used to protect an account. A
   long, unique passphrase can be easier to remember and harder to guess than a

@@ -23,14 +23,14 @@
   </topicref>
 
   <topicref href="MFA_C_what-is-MFA.dita">
-    <topicref href="MFA_C_duo-mobile-app.dita"/>
+    <topicref href="MFA_C_what-is-duo-mobile.dita"/>
 
     <topicref href="MFA_T_how-to-enroll-duo.dita"/>
 
     <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
   </topicref>
 
-  <topicref href="WIFI_C_understanding-nc-state-wi-fi.dita">
+  <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita">
     <topicref href="WIFI_T_connecting-to-nc-states-wi-fi.dita"/>
 
     <topicref href="WIFI_T_maintaining-a-secure-wifi-network.dita"/>
@@ -77,6 +77,7 @@
 
   <topicref href="conrefs.dita" processing-role="resource-only"/>
 
+  <!-- reltable -->
   <reltable title="Cybersecurity Cross-Topic Relationships">
     <relheader>
       <relcolspec type="concept"/>
@@ -96,7 +97,7 @@
 
         <topicref href="VPN_C_what-is-nc-states-virtual-private-network-policy.dita"/>
 
-        <topicref href="WIFI_C_understanding-nc-state-wi-fi.dita"/>
+        <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita"/>
       </relcell>
 
       <relcell>

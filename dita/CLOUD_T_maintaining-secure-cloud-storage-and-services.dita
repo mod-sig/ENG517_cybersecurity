@@ -55,7 +55,7 @@
 
       <step>
         <cmd>Be vigilant against <xref format="dita"
-        href="SEC_T_avoiding-and-reporting-phishing-scams.dita"
+        href="SOCENG_T_avoiding-and-reporting-phishing-scams.dita"
         scope="local">phishing attempts</xref> to trick you into clicking on a
         link and entering your cloud account credentials.</cmd>
       </step>

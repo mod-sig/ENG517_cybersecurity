@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
-<task id="avoiding_and_reporting_phishing_scams">
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN" "generalTask.dtd">
+<task id="SOCENG_T_avoiding-and-reporting-phishing-scams">
   <title>Avoiding and Reporting Phishing Scams</title>
-  <shortdesc>Follow these steps to recognize suspicious messages, verify links and requests, and report suspected phishing that could affect NC State students, faculty, staff, or visitors.</shortdesc>
+  <shortdesc>Follow these steps to recognize suspicious messages, verify links and requests, and report suspected phishing that could affect NC State students, staff, or visitors.</shortdesc>
 
   <prolog>
     <author>Josephine Roy</author>
@@ -67,6 +67,7 @@
     </result>
     <postreq>
       <p>When in doubt, do not click, reply, download, pay, or provide information. Visit the official NC State website or contact a known university support channel to verify the request. Reporting suspected phishing promptly helps protect students, faculty, staff, visitors, and university resources.</p>
+      <note conref="conrefs.dita#reusable-conref-elements/help-desk-contact-info"/>
     </postreq>
   </taskbody>
 </task>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
-<task id="securing_your_mobile_device">
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN" "generalTask.dtd">
+<task id="PHYDEVSEC_T_securing-your-mobile-device">
   <title>Securing Your Mobile Device</title>
   <shortdesc>Follow these steps to protect a smartphone or tablet used by NC State students, faculty, staff, and visitors from loss, unauthorized access, and common cybersecurity threats.</shortdesc>
 
@@ -9,9 +9,9 @@
     <source format="html"
             href="https://www.cisa.gov/secure-our-world"
             scope="external"/>
-    <source format="html"
-            href="https://oit.ncsu.edu/cybersecurity/"
-            scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://oit.ncsu.edu/cybersecurity"/>
+    </metadata>
   </prolog>
 
   <taskbody>
