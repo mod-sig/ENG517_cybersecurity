@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
 <concept id="cybersecurity-homepage" xml:lang="en-us">
-    <title>Cybersecurity Homepage</title>
+    <title>Cybersecurity at NC State</title>
     <shortdesc>These webpages provide help for various cybersecurity-related concerns at
         NC State for staff, students, and visitors.</shortdesc>
     <prolog>
@@ -11,8 +11,24 @@
         <critdates><created date="2026-11-10"/></critdates>
     </prolog>
     <conbody>
-        <p>Placeholder conbody for our homepage. It will eventually describe the
-            organization of the pages or an overview of the various topics,
-            helping users decide where to look for information.</p>
+        <p>Select a topic from the menu to view more information.</p>
+        <ul>
+            <li audience="staff students"><uicontrol>Unity ID</uicontrol> and <uicontrol>Duo and Multifactor Authentication (MFA)</uicontrol> help you access digital services at NC State.</li>
+            <li audience="staff students"><uicontrol>Wi-Fi Networks</uicontrol> and <uicontrol>Virtual Private Networks (VPNs)</uicontrol> help you connect to the internet as well as specific NC State resources.</li>
+            <li audience="visitors"><uicontrol>Wi-Fi Networks</uicontrol> help you connect to the internet.</li>
+            <li>Other topics provide information about digital devices and services:
+                <ul>
+                    <li><uicontrol>Passwords</uicontrol> are essential to securing your accounts.</li>
+                    <li><uicontrol>Social Media</uicontrol> is a common threat vector for cyberattacks.</li>
+                    <li><uicontrol>Artificial Intelligence (AI) and Large Language Models (LLMs)</uicontrol> are increasingly becoming popular but must be used with caution.</li>
+                    <li><uicontrol>Data Sharing</uicontrol> best practices can help you avoid <term keyref="cybersecurity-incident">cybersecurity incidents</term>.</li>
+                    <li><uicontrol>Software and Hardware Security</uicontrol> includes securing the devices you use (hardware such as laptops and smartphones) and the programs you run on those devices.</li>
+                    <li><uicontrol>Cloud Storage and Services</uicontrol> includes services and data you access on the internet.</li>
+                    <li><uicontrol>Physical Device Security</uicontrol> complements digital security such as passwords and multifactor authentication.</li>
+                    <li audience="staff students"><uicontrol>Social Engineering Scams</uicontrol> commonly target university students and staff and can be very costly.</li>
+                    <li audience="visitors"><uicontrol>Social Engineering Scams</uicontrol> are common and can be very costly.</li>
+                </ul>
+            </li>
+        </ul>
     </conbody>
 </concept>

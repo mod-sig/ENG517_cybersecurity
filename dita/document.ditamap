@@ -6,65 +6,63 @@
 
   <topicmeta>
     <author>Faith Jezioranski-Davis</author>
-
     <author>Josephine Roy</author>
-
     <author>Alice White</author>
   </topicmeta>
 
   <topicref href="index.dita"/>
 
-  <topicref href="UNITY_C_what-is-a-unity-id.dita">
+  <topicref href="UNITY_C_what-is-a-unity-id.dita" locktitle="yes" navtitle="Unity ID">
     <topicref href="UNITY_T_setting-up-your-unity-account.dita"/>
     <topicref href="UNITY_T_resetting-your-unity-password.dita"/>
   </topicref>
 
-  <topicref href="PASSWD_C_create-good-password.dita">
-    <topicref href="PASSWD_T_creating-a-strong-password.dita"/>
-    <topicref href="PASSWD_C_what-is-a-passphrase.dita"/>
-    <topicref href="PASSWD_C_what-is-a-passkey.dita"/>
-  </topicref>
-
-  <topicref href="MFA_C_what-is-MFA.dita">
+  <topicref href="MFA_C_what-is-MFA.dita" locktitle="yes" navtitle="Duo and Multifactor Authentication (MFA)">
     <topicref href="MFA_C_what-is-duo-mobile.dita"/>
     <topicref href="MFA_T_enrolling-in-duo-mfa.dita"/>
     <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
   </topicref>
 
-  <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita">
+  <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita" locktitle="yes" navtitle="Wi-Fi Networks">
     <topicref href="WIFI_T_connecting-to-nc-states-wi-fi.dita"/>
     <topicref href="WIFI_T_maintaining-a-secure-wifi-network.dita"/>
   </topicref>
 
-  <topicref href="VPN_C_what-is-a-vpn.dita">
+  <topicref href="VPN_C_what-is-a-vpn.dita" locktitle="yes" navtitle="Virtual Private Networks (VPNs)">
     <topicref href="VPN_C_what-is-nc-states-virtual-private-network-policy.dita"/>
     <topicref href="VPN_T_connecting-to-the-nc-state-virtual-private-network.dita"/>
   </topicref>
 
-  <topicref href="SOCMEDIA_C_securing-social-media-accounts.dita"/>
+  <topicref href="PASSWD_C_create-good-password.dita" locktitle="yes" navtitle="Passwords">
+    <topicref href="PASSWD_T_creating-a-strong-password.dita"/>
+    <topicref href="PASSWD_C_what-is-a-passphrase.dita"/>
+    <topicref href="PASSWD_C_what-is-a-passkey.dita"/>
+  </topicref>
 
-  <topicref href="SHARE_T_sharing-data-safely.dita"/>
+  <topicref href="SOCMEDIA_C_securing-social-media-accounts.dita" locktitle="yes" navtitle="Social Media"/>
 
-  <topicref href="SOFTWARE_C_software-hardware-cybersecurity.dita">
+  <topicref href="AILLM_C_what-is-artificial-intelligence.dita" locktitle="yes" navtitle="Artificial Intelligence (AI) and Large Language Models (LLMs)">
+    <topicref href="AILLM_R_list-of-approved-ai-tools-at-nc-state.dita"/>
+  </topicref>
+
+  <topicref href="SHARE_T_sharing-data-safely.dita" locktitle="yes" navtitle="Data Sharing"/>
+
+  <topicref href="SOFTWARE_C_software-hardware-cybersecurity.dita" locktitle="yes" navtitle="Software and Hardware Security">
     <topicref href="SOFTWARE_C_what-is-a-firewall.dita"/>
     <topicref href="SOFTWARE_T_strengthening-device-security-software-hardware.dita"/>
   </topicref>
 
-  <topicref href="CLOUD_C_what-is-cloud-storage.dita">
+  <topicref href="CLOUD_C_what-is-cloud-storage.dita" locktitle="yes" navtitle="Cloud Storage and Services">
     <topicref href="CLOUD_C_five-foundations-of-cloud-security.dita"/>
     <topicref href="CLOUD_T_maintaining-secure-cloud-storage-and-services.dita"/>
     <topicref href="CLOUD_R_list-of-cloud-storage-and-services-at-nc-state.dita"/>
   </topicref>
 
-  <topicref href="PHYDEVSEC_T_physically-securing-digital-devices.dita">
+  <topicref href="PHYDEVSEC_T_physically-securing-digital-devices.dita" locktitle="yes" navtitle="Physical Device Security">
     <topicref href="PHYDEVSEC_T_securing-your-mobile-device.dita"/>
   </topicref>
 
-  <topicref href="AILLM_C_what-is-artificial-intelligence.dita">
-    <topicref href="AILLM_R_list-of-approved-ai-tools-at-nc-state.dita"/>
-  </topicref>
-
-  <topicref href="SOCENG_C_what-are-phishing-emails.dita">
+  <topicref href="SOCENG_C_what-are-phishing-emails.dita" locktitle="yes" navtitle="Social Engineering Scams">
     <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita"/>
     <topicref href="SOCENG_T_avoiding-and-reporting-phishing-scams.dita"/>
   </topicref>
