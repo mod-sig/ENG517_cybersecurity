@@ -11,6 +11,10 @@ jobs:
     steps:
       - name: Git checkout
         uses: actions/checkout@v2
+      - name: Prepare root landing page
+        run: |
+          mkdir -p out/html
+          cp .github/dita-ot/index.html out/html/index.html
       - name: Build Bootstrap ⚙️
         uses: dita-ot/dita-ot-action@4.4
         with:
@@ -27,8 +31,6 @@ jobs:
             fox.jason.favicon
             fox.jason.open-graph
           project: .github/dita-ot/html.xml
-      - name: Add root landing page
-        run: cp .github/dita-ot/index.html out/html/index.html
       - name: Deploy HTML 🚀
         uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
