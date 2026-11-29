@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
-<task id="UNITY_T_setting-up-your-unity-account" audience="staff students">
+<task id="UNITY_T_setting-up-your-unity-account">
     <title>Setting Up Your Unity Account</title>
 
     <shortdesc>You can use your Unity account after setting up Duo multifactor authentication (MFA), setting up your security questions, and changing your password from the default password.</shortdesc>

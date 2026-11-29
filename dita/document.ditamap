@@ -70,9 +70,9 @@
   <!-- content below here is not for the TOC -->
   <glossref href="glossary/cybersecurity-incident.dita" keys="cybersecurity-incident"/>
 
-  <topicref href="REUSE_T_reporting-a-cybersecurity-incident.dita" toc="no"/>
-  <topicref href="REUSE_R_list-of-local-it-support-teams.dita" toc="no"/>
-  <topicref href="REUSE_C_what-is-the-oit-walk-in-center.dita" toc="no"/>
+  <topicref href="REUSE_T_reporting-a-cybersecurity-incident.dita" toc="no" audience="staff students"/>
+  <topicref href="REUSE_R_list-of-local-it-support-teams.dita" toc="no" audience="staff students"/>
+  <topicref href="REUSE_C_what-is-the-oit-walk-in-center.dita" toc="no" audience="staff students"/>
   <topicref href="conrefs.dita" processing-role="resource-only"/>
 
   <!-- reltable -->
