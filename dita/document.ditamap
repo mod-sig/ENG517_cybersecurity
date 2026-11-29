@@ -14,211 +14,178 @@
 
   <topicref href="index.dita"/>
 
+  <topicref href="UNITY_C_what-is-a-unity-id.dita">
+    <topicref href="UNITY_T_setting-up-your-unity-account.dita"/>
+    <topicref href="UNITY_T_resetting-your-unity-password.dita"/>
+  </topicref>
+
   <topicref href="PASSWD_C_create-good-password.dita">
     <topicref href="PASSWD_T_creating-a-strong-password.dita"/>
-
     <topicref href="PASSWD_C_what-is-a-passphrase.dita"/>
-
     <topicref href="PASSWD_C_what-is-a-passkey.dita"/>
   </topicref>
 
   <topicref href="MFA_C_what-is-MFA.dita">
     <topicref href="MFA_C_what-is-duo-mobile.dita"/>
-
     <topicref href="MFA_T_enrolling-in-duo-mfa.dita"/>
-
     <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
   </topicref>
 
   <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita">
     <topicref href="WIFI_T_connecting-to-nc-states-wi-fi.dita"/>
-
     <topicref href="WIFI_T_maintaining-a-secure-wifi-network.dita"/>
   </topicref>
 
   <topicref href="VPN_C_what-is-a-vpn.dita">
     <topicref href="VPN_C_what-is-nc-states-virtual-private-network-policy.dita"/>
-
     <topicref href="VPN_T_connecting-to-the-nc-state-virtual-private-network.dita"/>
   </topicref>
 
-  <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita"/>
+  <topicref href="SOCMEDIA_C_securing-social-media-accounts.dita"/>
 
-  <topicref href="SHARE_T_how-to-safely-share-data.dita"/>
+  <topicref href="SHARE_T_sharing-data-safely.dita"/>
 
-  <!-- SHARE topics placeholder (Data Sharing) -->
-
-  <topicref href="SOFTWARE_C_what-is-a-firewall.dita"/>
+  <topicref href="SOFTWARE_C_software-hardware-cybersecurity.dita">
+    <topicref href="SOFTWARE_C_what-is-a-firewall.dita"/>
+    <topicref href="SOFTWARE_T_strengthening-device-security-software-hardware.dita"/>
+  </topicref>
 
   <topicref href="CLOUD_C_what-is-cloud-storage.dita">
+    <topicref href="CLOUD_C_five-foundations-of-cloud-security.dita"/>
     <topicref href="CLOUD_T_maintaining-secure-cloud-storage-and-services.dita"/>
-
     <topicref href="CLOUD_R_list-of-cloud-storage-and-services-at-nc-state.dita"/>
   </topicref>
 
-  <topicref href="PHYDEVSEC_T_physically-securing-digital-devices.dita"/>
+  <topicref href="PHYDEVSEC_T_physically-securing-digital-devices.dita">
+    <topicref href="PHYDEVSEC_T_securing-your-mobile-device.dita"/>
+  </topicref>
 
   <topicref href="AILLM_C_what-is-artificial-intelligence.dita">
     <topicref href="AILLM_R_list-of-approved-ai-tools-at-nc-state.dita"/>
   </topicref>
 
-  <!-- SOCMEDIA topics placeholder (Social Media) -->
+  <topicref href="SOCENG_C_what-are-phishing-emails.dita">
+    <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita"/>
+    <topicref href="SOCENG_T_avoiding-and-reporting-phishing-scams.dita"/>
+  </topicref>
 
   <!-- content below here is not for the TOC -->
-
-  <glossref href="glossary/cybersecurity-incident.dita"
-            keys="cybersecurity-incident"/>
+  <glossref href="glossary/cybersecurity-incident.dita" keys="cybersecurity-incident"/>
 
   <topicref href="REUSE_T_reporting-a-cybersecurity-incident.dita" toc="no"/>
-
   <topicref href="REUSE_R_list-of-local-it-support-teams.dita" toc="no"/>
-
   <topicref href="REUSE_C_what-is-the-oit-walk-in-center.dita" toc="no"/>
-
   <topicref href="conrefs.dita" processing-role="resource-only"/>
 
   <!-- reltable -->
   <reltable title="Cybersecurity Cross-Topic Relationships">
     <relheader>
       <relcolspec type="concept"/>
-
       <relcolspec type="task"/>
-
       <relcolspec type="reference"/>
     </relheader>
 
-    <!-- Network & Remote Access -->
-
-    <!-- Contains VPN and WIFI topics (siblings allowed due to cross-domain mix) -->
-
+    <!-- Network and Remote Access -->
+    <!-- VPN and WIFI topics -->
     <relrow>
       <relcell>
         <topicref href="VPN_C_what-is-a-vpn.dita"/>
-
         <topicref href="VPN_C_what-is-nc-states-virtual-private-network-policy.dita"/>
-
         <topicref href="WIFI_C_what-are-nc-states-wi-fi-networks.dita"/>
       </relcell>
 
       <relcell>
         <topicref href="VPN_T_connecting-to-the-nc-state-virtual-private-network.dita"/>
-
         <topicref href="WIFI_T_maintaining-a-secure-wifi-network.dita"/>
-
         <topicref href="WIFI_T_connecting-to-nc-states-wi-fi.dita"/>
       </relcell>
 
       <relcell/>
     </relrow>
 
-    <!-- Identity, Passwords, & MFA -->
-
-    <!-- Contains UNITY, PASSWD, and MFA topics -->
-
+    <!-- Identity, Passwords, and MFA -->
+    <!-- UNITY, PASSWD, and MFA topics -->
     <relrow>
       <relcell>
-        <!--topicref href="UNITY_C_.dita"/ -->
-
+        <topicref href="UNITY_C_what-is-a-unity-id.dita"/>
         <topicref href="PASSWD_C_create-good-password.dita"/>
-
         <topicref href="PASSWD_C_what-is-a-passkey.dita"/>
-
         <topicref href="PASSWD_C_what-is-a-passphrase.dita"/>
-
         <topicref href="MFA_C_what-is-MFA.dita"/>
       </relcell>
 
       <relcell>
-        <!-- topicref href="UNITY_T_setting-your-unity-id-password.dita"/ -->
-
+        <topicref href="UNITY_T_setting-up-your-unity-account.dita"/>
+        <topicref href="UNITY_T_resetting-your-unity-password.dita"/>
         <topicref href="PASSWD_T_creating-a-strong-password.dita"/>
-
         <topicref href="MFA_T_enrolling-in-duo-mfa.dita"/>
-
         <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
       </relcell>
 
       <relcell/>
     </relrow>
 
-    <!-- Threat Identification & Incident Support (Funnel) -->
-
-    <!-- Contains SOCENG, SOCMEDIA, and REUSE topics -->
-
+    <!-- Threat Identification and Incident Support -->
+    <!-- SOCENG, SOCMEDIA, and REUSE topics -->
     <relrow>
       <relcell>
-        <!-- topicref href="SOCENG_C_social-engineering-tactics.dita" linking="sourceonly"/ -->
-
-        <!-- topicref href="SOCMEDIA_C_what-are-common-social-media-scams.dita" linking="sourceonly"/ -->
-
-        <topicref href="REUSE_C_what-is-the-oit-walk-in-center.dita"
-                  linking="targetonly"/>
+        <topicref href="SOCENG_C_what-are-phishing-emails.dita" linking="sourceonly"/>
+        <topicref href="SOCMEDIA_C_securing-social-media-accounts.dita" linking="sourceonly"/>
+        <topicref href="REUSE_C_what-is-the-oit-walk-in-center.dita" linking="targetonly"/>
       </relcell>
 
       <relcell>
-        <!-- topicref href="SOCENG_T_identifying-phishing-scams.dita" linking="sourceonly"/ -->
+        <topicref href="SOCENG_T_avoiding-and-reporting-phishing-scams.dita" linking="sourceonly"/>
+        <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita" linking="sourceonly"/>
+        <topicref href="SHARE_T_sharing-data-safely.dita" linking="sourceonly"/>
 
-        <topicref href="SOCENG_T_reporting-suspected-phishing-emails.dita"
-                  linking="sourceonly"/>
-
-        <!-- topicref href="SOCMEDIA_T_avoiding-social-media-scams.dita" linking="sourceonly"/ -->
-
-        <!-- Incident response receives links from multiple threat vectors -->
-
-        <topicref href="REUSE_T_reporting-a-cybersecurity-incident.dita"
-                  linking="targetonly"/>
+        <!-- incident response receives links from multiple sources -->
+        <topicref href="REUSE_T_reporting-a-cybersecurity-incident.dita" linking="targetonly"/>
       </relcell>
 
       <relcell>
-        <topicref href="REUSE_R_list-of-local-it-support-teams.dita"
-                  linking="targetonly"/>
+        <topicref href="REUSE_R_list-of-local-it-support-teams.dita" linking="targetonly"/>
       </relcell>
     </relrow>
 
-    <!-- Device Hardening, Software, & Cloud -->
-
-    <!-- Contains CLOUD, SOFTWARE, and PHYDEVSEC topics -->
-
+    <!-- Device Hardening, Software, and Cloud -->
+    <!-- CLOUD, SOFTWARE, and PHYDEVSEC topics -->
     <relrow>
       <relcell>
         <topicref href="CLOUD_C_what-is-cloud-storage.dita"/>
-
+        <topicref href="CLOUD_C_five-foundations-of-cloud-security.dita"/>
+        <topicref href="SOFTWARE_C_software-hardware-cybersecurity.dita"/>
         <topicref href="SOFTWARE_C_what-is-a-firewall.dita"/>
-
-        <!-- topicref href="SOFTWARE_C_.dita"/ -->
       </relcell>
 
       <relcell>
         <topicref href="CLOUD_T_maintaining-secure-cloud-storage-and-services.dita"/>
-
         <topicref href="PHYDEVSEC_T_physically-securing-digital-devices.dita"/>
+        <topicref href="PHYDEVSEC_T_securing-your-mobile-device.dita"/>
+        <topicref href="SOFTWARE_T_strengthening-device-security-software-hardware.dita"/>
       </relcell>
 
       <relcell>
-        <topicref href="CLOUD_R_list-of-cloud-storage-and-services-at-nc-state.dita"/>
-
-        <!-- topicref href="SOFTWARE_R_.dita"/ -->
+        <topicref href="CLOUD_R_list-of-cloud-storage-and-services-at-nc-state.dita" linking="targetonly"/>
       </relcell>
     </relrow>
 
-    <!-- AI Tools & Approved Technologies Ecosystem -->
-
-    <!-- Contains AILLM, SOFTWARE, and CLOUD topics -->
-
+    <!-- AI Tools and Approved Technologies -->
+    <!-- AILLM, SOFTWARE, and CLOUD topics -->
     <relrow>
       <relcell>
         <topicref href="AILLM_C_what-is-artificial-intelligence.dita"/>
+        <topicref href="CLOUD_C_what-is-cloud-storage.dita"/>
+        <topicref href="CLOUD_C_five-foundations-of-cloud-security.dita"/>
       </relcell>
 
       <relcell>
-        <!-- topicref href="AILLM_T_.dita"/ -->
+        <topicref href="CLOUD_T_maintaining-secure-cloud-storage-and-services.dita"/>
+        <topicref href="SOFTWARE_T_strengthening-device-security-software-hardware.dita"/>
       </relcell>
 
       <relcell>
         <topicref href="AILLM_R_list-of-approved-ai-tools-at-nc-state.dita"/>
-
-        <!-- topicref href="SOFTWARE_R_.dita"/ -->
-
         <topicref href="CLOUD_R_list-of-cloud-storage-and-services-at-nc-state.dita"/>
       </relcell>
     </relrow>
