@@ -3,10 +3,17 @@
 <concept id="UNITY_C_what-is-a-unity-id">
     <title>What is a Unity ID?</title>
     <shortdesc>All students and staff are assigned a Unity ID, which grants access to various digital services such as email.</shortdesc>
+
+    <prolog>
+        <author>Alice White</author>
+        <source href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0012900" scope="external"/>
+        <critdates><created date="2026-11-29"/></critdates>
+    </prolog>
+
     <conbody>
         <section id="composition">
             <p>
-            Each student is assigned a Unity ID composed of letters (and sometimes numbers) up to eight characters long.
+            Each <ph audience="staff">staff member</ph><ph audience="students">student</ph> is assigned a Unity ID composed of letters (and sometimes numbers) up to eight characters long.
             Usually, your Uniity ID is your first and middle initials followed by up to six letters from your last name, but if that has already been assigned to someone else, then the last characters may be substituted with numbers.
             Your Unity ID is used to log into the MyPack Portal as well as into your NC State Gmail account.
             </p>
@@ -16,7 +23,7 @@
         If someone has already been assigned <b>gwaberna</b> then George might be assigned <b>gwabern2</b>, <b>gwabern3</b>, and so on.
         </example>
         <section id="help">
-        If you need help with your Unity ID or password, contact the NC State Help Desk.
+            <p>If you need help with your Unity ID or password, contact the NC State Help Desk.</p>
         <note conref="conrefs.dita#reusable-conref-elements/help-desk-contact-info"/>
         </section>
     </conbody>

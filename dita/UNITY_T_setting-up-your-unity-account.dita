@@ -5,6 +5,12 @@
 
     <shortdesc>You can use your Unity account after setting up Duo multifactor authentication (MFA), setting up your security questions, and changing your password from the default password.</shortdesc>
 
+    <prolog>
+        <author>Alice White</author>
+        <source href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0015795" scope="external"/>
+        <critdates><created date="2026-11-29"/></critdates>
+    </prolog>
+
     <taskbody>
         <prereq>
             <p>You will need these items before starting:</p>
