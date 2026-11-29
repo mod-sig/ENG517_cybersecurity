@@ -113,20 +113,15 @@
     establishes a connection to the NC State VPN for the resources your
     account is authorized to access.</p></result>
 
-    <postreq><p>VPN users are automatically disconnected after a predetermined
-    period of inactivity. Sign in again to reconnect.</p> <p>Use the VPN in
-    accordance with the <xref
-    href="https://oit.ncsu.edu/vpn-acceptable-use-policy/" scope="external">NC State VPN
-    Acceptable Use Policy</xref> and the <xref
-    href="https://policies.ncsu.edu/regulation/reg-08-00-03-computer-use/" scope="external">NC
-    State Computer Use Regulation</xref>. Do not share your credentials or
-    allow unauthorized people to use your VPN connection.</p> <p>If you cannot
-    install or connect to the VPN, consult the <xref
-    href="https://ncsu.service-now.com/kb_view.do?sysparm_article=KB0016406" scope="external">Connect
-    to the NC State VPN</xref> article or contact the NC State Help Desk at
-    919-515-HELP.</p> <p>Visitors who have not been granted VPN access should
-    contact their NC State sponsor or university IT support. For campus guest
-    Wi-Fi, consult the <xref href="https://wifi.ncsu.edu/" scope="external">NC State Wireless
-    Network Access</xref> website.</p></postreq>
+    <tasktroubleshooting>
+      <p>If you cannot install or connect to the VPN, consult the <xref href="https://ncsu.service-now.com/kb_view.do?sysparm_article=KB0016406" scope="external">Connect to the NC State VPN</xref> article or contact the NC State Help Desk.</p>
+      <note conref="conrefs.dita#reusable-conref-elements/help-desk-contact-info"/>
+      <p>VPN users are automatically disconnected after a predetermined period of inactivity. Sign in again to reconnect.</p>
+    </tasktroubleshooting>
+
+    <postreq>
+       <p>Use the VPN in accordance with the <xref href="https://oit.ncsu.edu/vpn-acceptable-use-policy/" scope="external">NC State VPN Acceptable Use Policy</xref> and the <xref href="https://policies.ncsu.edu/regulation/reg-08-00-03-computer-use/" scope="external">NC State Computer Use Regulation</xref>. Do not share your credentials or allow unauthorized people to use your VPN connection.</p>
+      <p audience="visitors">Visitors who have not been granted VPN access should contact their NC State sponsor or university IT support. For campus guest Wi-Fi, consult the <xref href="https://wifi.ncsu.edu/" scope="external">NC State Wireless Network Access</xref> website.</p>
+    </postreq>
   </taskbody>
 </task>
