@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN" "generalTask.dtd">
 <task id="strengthening_device_security_software_hardware">
   <title>Strengthening Your Device Security with Software and Hardware Protections</title>
-  <shortdesc>Follow these steps to strengthen the security of a personal or university-managed device using software protections, built-in hardware features, and safe handling practices.</shortdesc>
+  <shortdesc>Strengthen the security of a personal or university-managed device using software protections, built-in hardware features, and safe handling practices.</shortdesc>
   <prolog>
     <author>Josephine Roy</author>
     <source format="html"
@@ -53,6 +53,7 @@
     </result>
     <postreq>
       <p>For university-managed devices or information, follow NC State policies and current IT instructions. If you are unsure whether a security change is permitted or how to respond to a suspected incident, contact NC State IT support for guidance.</p>
+      <note conref="conrefs.dita#reusable-conref-elements/help-desk-contact-info"/>
     </postreq>
   </taskbody>
 </task>
