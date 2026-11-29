@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
 "generalTask.dtd">
-<task id="MFA_T_how-to-enroll-duo">
-  <title>How to Enroll in DUO Multifactor Authentication</title>
+<task id="MFA_T_enrolling-in-duo-mfa">
+  <title>Enrolling in Duo Multifactor Authentication (MFA)</title>
 
-  <shortdesc>Enrolling in DUO MFA at NC State adds an extra layer of
+  <shortdesc>Enrolling in Duo MFA at NC State adds an extra layer of
   protection for your NC State unity ID.</shortdesc>
 
   <prolog>

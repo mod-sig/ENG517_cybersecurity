@@ -25,7 +25,7 @@
   <topicref href="MFA_C_what-is-MFA.dita">
     <topicref href="MFA_C_what-is-duo-mobile.dita"/>
 
-    <topicref href="MFA_T_how-to-enroll-duo.dita"/>
+    <topicref href="MFA_T_enrolling-in-duo-mfa.dita"/>
 
     <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
   </topicref>
@@ -133,7 +133,7 @@
 
         <topicref href="PASSWD_T_creating-a-strong-password.dita"/>
 
-        <topicref href="MFA_T_how-to-enroll-duo.dita"/>
+        <topicref href="MFA_T_enrolling-in-duo-mfa.dita"/>
 
         <topicref href="MFA_T_using-duo-push-multifactor-authentication.dita"/>
       </relcell>
