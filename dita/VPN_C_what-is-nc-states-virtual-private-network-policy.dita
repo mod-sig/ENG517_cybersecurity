@@ -8,6 +8,13 @@
   university's remote-access VPN, who may use it, and the responsibilities
   users must follow when accessing the NC State network.</shortdesc>
 
+<prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+        href="https://oit.ncsu.edu/it-security/"
+        scope="external"/>
+</prolog>
+
   <conbody>
     <section id="what-is-vpn"><title>What is a virtual private network?</title> <p>A virtual
     private network (VPN) creates a private connection over a public network,

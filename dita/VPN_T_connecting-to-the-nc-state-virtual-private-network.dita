@@ -9,6 +9,16 @@
   credentials, and Duo authentication. Visitors must first obtain confirmation
   that they are eligible for VPN access.</shortdesc>
 
+<prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+        href="https://oit.ncsu.edu/it-security/"
+        scope="external"/>
+    <source format="html"
+        href="https://wifi.ncsu.edu/"
+        scope="external"/>
+</prolog>
+
   <taskbody>
     <context><p>This task provides guidance for NC State faculty, students,
     staff, and visitors. The VPN Acceptable Use Policy identifies approved NC
