@@ -8,6 +8,16 @@
   long, unique passphrase can be easier to remember and harder to guess than a
   short password.</shortdesc>
 
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+      href="https://ncsu.service-now.com/kb?id=kb_article_view&amp;sysparm_article=KB0017867"
+      scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://oit.ncsu.edu/it-security/password-standard"/>
+    </metadata>
+  </prolog>
+
   <conbody>
     <section id="understand-passphrases"><title>Understand passphrases</title> <p>A passphrase is a
     password made up of a sequence of words. Its length helps make it

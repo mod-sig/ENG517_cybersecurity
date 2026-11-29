@@ -35,8 +35,11 @@
       </step>
 
       <step>
-        <cmd>Use a strong password and MFA to make it more difficult for
-        threat actors to access your cloud account.</cmd>
+        <cmd>Use a <xref format="dita"
+        href="PASSWD_T_creating-a-strong-password.dita" scope="local">strong
+        password</xref> and <xref format="dita" href="MFA_C_what-is-MFA.dita"
+        scope="local">MFA</xref> to make it more difficult for threat actors
+        to access your cloud account.</cmd>
       </step>
 
       <step>
@@ -51,8 +54,10 @@
       </step>
 
       <step>
-        <cmd>Be vigilant against phishing attempts to trick you into clicking
-        on a link and entering your cloud account credentials.</cmd>
+        <cmd>Be vigilant against <xref format="dita"
+        href="SEC_T_avoiding-and-reporting-phishing-scams.dita"
+        scope="local">phishing attempts</xref> to trick you into clicking on a
+        link and entering your cloud account credentials.</cmd>
       </step>
 
       <step>

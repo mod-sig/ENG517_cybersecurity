@@ -7,6 +7,16 @@
   <shortdesc>Follow the instructions for your role and device to connect to
   eduroam, ncsu-guest, or the ncsu (Nomad) network on campus.</shortdesc>
 
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+      href="https://wifi.ncsu.edu/"
+      scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://cloud.securew2.com"/>
+    </metadata>
+  </prolog>
+
   <taskbody>
     <context><p>These instructions are for NC State students, faculty, staff,
     and visitors who need wireless internet access on campus. Complete the

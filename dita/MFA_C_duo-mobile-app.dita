@@ -8,6 +8,16 @@
   when signing in to university services by using a push notification or a
   passcode.</shortdesc>
 
+  <prolog>
+    <author>Josephine Roy</author>
+    <source format="html"
+      href="https://ncsu.service-now.com/kb_view.do?sys_kb_id=fccdf87a836efad0f78bf1647daad3d4"
+      scope="external"/>
+    <metadata>
+      <othermeta name="secondary-source" content="https://ncsu.service-now.com/kb_view.do?sys_kb_id=7e445a7f9710b9144972722f2153aff9"/>
+    </metadata>
+  </prolog>
+
   <conbody>
     <section id="duo-protect"><title>How Duo protects your NC State account</title> <p>Your NC
     State Unity ID and password provide the first level of protection for your
