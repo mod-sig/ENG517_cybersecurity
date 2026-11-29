@@ -27,8 +27,8 @@ jobs:
             fox.jason.favicon
             fox.jason.open-graph
           project: .github/dita-ot/html.xml
-          build: |
-            dita -i dita/document.ditamap -o out/html -f html5 --filter=dita/filters/students.ditaval
+      - name: Add root landing page
+        run: cp .github/dita-ot/index.html out/html/index.html
       - name: Deploy HTML 🚀
         uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:

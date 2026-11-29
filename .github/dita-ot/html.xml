@@ -1,37 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://www.dita-ot.org/rng/project.rnc" type="application/relax-ng-compact-syntax"?>
 <project xmlns="https://www.dita-ot.org/project">
-  <context id="html" name="HTML">
+  <!-- Shared Bootstrap publication settings -->
+  <publication id="bootstrap-html" transtype="html5-bootstrap">
+    <param name="args.copycss" value="yes"/>
+    <param name="args.css" value="theme.css"/>
+    <param name="args.csspath" value="css"/>
+    <param name="args.cssroot" path="."/>
+    <param name="args.favicon" value="favicon.svg"/>
+    <param name="args.faviconpath" value="favicon"/>
+    <param name="args.faviconroot" path="."/>
+    <param name="args.hdr" href="header.xml"/>
+    <param name="args.ftr" href="footer.xml"/>
+    <param name="html5.toc.generate" value="no"/>
+    <param name="args.rellinks" value="nofamily"/>
+    <param name="nav-toc" value="collapsible"/>
+    <param name="scrollspy-toc" value="list"/>
+    <param name="processing-mode" value="strict"/>
+    <param name="icons.include" value="yes"/>
+    <param name="args.breadcrumbs" value="yes"/>
+    <param name="menubar-toc.include" value="no"/>
+    <param name="bootstrap.css.topic.title" value="text-primary"/>
+    <param name="bootstrap.css.section.title" value="h4 text-secondary"/>
+    <param name="open-graph.url" value="https://jason-fox.github.io/dita-ot-plugins"/>
+    <param name="prism.use.theme" value="solarized"/>
+  </publication>
+
+  <!-- contexts pairing the ditamap with each audience DITAVAL -->
+  <context id="html-staff" name="Staff HTML">
     <input href="../../dita/document.ditamap"/>
     <profile>
       <ditaval href="html.ditaval"/>
+      <ditaval href="../../dita/filters/staff.ditaval"/>
     </profile>
   </context>
-  <deliverable name="HTML5" id="html">
-    <context idref="html"/>
-    <output href="html"/>
-    <publication transtype="html5-bootstrap">
-      <param name="args.copycss" value="yes"/>
-      <param name="args.css" value="theme.css"/>
-      <param name="args.csspath" value="css"/>
-      <param name="args.cssroot" path="."/>
-      <param name="args.favicon" value="favicon.svg"/>
-      <param name="args.faviconpath" value="favicon"/>
-      <param name="args.faviconroot" path="."/>
-      <param name="args.hdr" href="header.xml"/>
-      <param name="args.ftr" href="footer.xml"/>
-      <param name="html5.toc.generate" value="no"/>
-      <param name="args.rellinks" value="nofamily"/>
-      <param name="nav-toc" value="collapsible"/>
-      <param name="scrollspy-toc" value="list"/>
-      <param name="processing-mode" value="strict"/>
-      <param name="icons.include" value="yes"/>
-      <param name="args.breadcrumbs" value="yes"/>
-      <param name="menubar-toc.include" value="no"/>
-      <param name="bootstrap.css.topic.title" value="text-primary"/>
-      <param name="bootstrap.css.section.title" value="h4 text-secondary"/>
-      <param name="open-graph.url" value="https://jason-fox.github.io/dita-ot-plugins"/>
-      <param name="prism.use.theme" value="solarized"/>
-    </publication>
+
+  <context id="html-students" name="Students HTML">
+    <input href="../../dita/document.ditamap"/>
+    <profile>
+      <ditaval href="html.ditaval"/>
+      <ditaval href="../../dita/filters/students.ditaval"/>
+    </profile>
+  </context>
+
+  <context id="html-visitors" name="Visitors HTML">
+    <input href="../../dita/document.ditamap"/>
+    <profile>
+      <ditaval href="html.ditaval"/>
+      <ditaval href="../../dita/filters/visitors.ditaval"/>
+    </profile>
+  </context>
+
+  <!-- deliverables outputting to out/html/<audience> -->
+  <deliverable name="Staff HTML5" id="staff">
+    <context idref="html-staff"/>
+    <output href="html/staff"/>
+    <publication idref="bootstrap-html"/>
+  </deliverable>
+
+  <deliverable name="Students HTML5" id="students">
+    <context idref="html-students"/>
+    <output href="html/students"/>
+    <publication idref="bootstrap-html"/>
+  </deliverable>
+
+  <deliverable name="Visitors HTML5" id="visitors">
+    <context idref="html-visitors"/>
+    <output href="html/visitors"/>
+    <publication idref="bootstrap-html"/>
   </deliverable>
 </project>

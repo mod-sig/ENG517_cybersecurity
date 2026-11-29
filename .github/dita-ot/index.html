@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity at NC State</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 4rem auto;
+      padding: 0 1.25rem;
+      color: #212529;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    a.card {
+      display: block;
+      padding: 1.5rem;
+      border: 1px solid #dee2e6;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    a.card:hover {
+      border-color: #0d6efd;
+      box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.08);
+    }
+    a.card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.25rem;
+      color: #0d6efd;
+    }
+    a.card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+  <h1>Select Your Documentation</h1>
+  <p>Choose the guide that matches your role:</p>
+  <div class="grid">
+    <a class="card" href="./staff/">
+      <h2>Staff</h2>
+    </a>
+    <a class="card" href="./students/">
+      <h2>Students</h2>
+    </a>
+    <a class="card" href="./visitors/">
+      <h2>Visitors</h2>
+    </a>
+  </div>
+</body>
+</html>
