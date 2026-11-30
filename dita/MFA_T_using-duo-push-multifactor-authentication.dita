@@ -17,8 +17,9 @@
   </prolog>
 
   <taskbody>
-    <prereq>You must have Duo downloaded onto a personal device before using
-    Duo.</prereq>
+    <prereq>You must <xref format="dita"
+    href="MFA_T_enrolling-in-duo-mfa.dita" scope="local">enroll in Duo</xref>
+    and download the Duo app onto a personal device before using Duo.</prereq>
 
     <context>NC State uses Duo as its MFA system that works to authenticate
     Unity ID logins. You can authenticate through Duo using Duo Push on a
