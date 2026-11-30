@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN" "generalTask.dtd">
 <task id="UNITY_T_setting-up-your-unity-account">
     <title>Setting Up Your Unity Account</title>
 
@@ -42,7 +42,7 @@
 
         <steps>
             <step>
-                <cmd>Go to the <uicontrol>Edit Security Questions</uicontrol> page.</cmd>
+                <cmd>Go to the <xref href="https://www.ncsu.edu/uia" format="html" scope="external">Edit Security Questions</xref> page.</cmd>
             </step>
             <step>
                 <cmd>Enter your Unity ID and your default password, then select <uicontrol>Login</uicontrol>.</cmd>
@@ -75,7 +75,7 @@
             
             <stepsection>Change your password</stepsection>
             <step>
-                <cmd>Go to the <xref href="https://www.ncsu.edu/password" scope="external">Password Change Form</xref>.</cmd>
+                <cmd>Go to the <xref href="https://www.ncsu.edu/password" format="html" scope="external">Password Change Form</xref>.</cmd>
             </step>
             <step>
                 <cmd>Enter your default password into the <uicontrol>Current Password</uicontrol> field.</cmd>

@@ -74,11 +74,10 @@
         <info>
           <p>If you do not know which group to select, consult the university's VPN connection instructions or contact the NC State Help Desk. Do not guess at a group selection.</p>
           <fig id="fig_vpn_dialogue">
-            <title>VPN Dialogue Box</title>
+            <title>Cisco AnyConnect Dialog Box</title>
             <image href="images/VPN-dialogue.png" placement="break">
-              <alt>A VPN dialogue box that has been connected to VPN Host "vpn.ncsu.edu". There is a selection field for GROUP followed by three text fields: a Username field, a Password field, and an additional Password field. A Login box is below these fields.</alt>
+              <alt>Cisco AnyConnect login dialog box showing a Group dropdown set to Duo, empty Username, Password, and Second Password fields, and Get Certificate, Cancel, and OK buttons.</alt>
             </image>
-            <p>A dialogue box connected to <codeph>vpn.ncsu.edu</codeph>. Note: Your window may appear slightly different from the window in the image (different colors, fonts, checkboxes, etc.).</p>
           </fig>
         </info>
       </step>

@@ -60,7 +60,7 @@
 
         <substeps>
           <substep>
-            <cmd>Open the <xref href="https://cloud.securew2.com/" scope="external">SecureW2
+            <cmd>Open the <xref href="https://cloud.securew2.com/public/12117/eduroam/" scope="external">SecureW2
             eduroam enrollment page</xref>.</cmd>
 
             <info><p>Check that the page identifies your device's operating
