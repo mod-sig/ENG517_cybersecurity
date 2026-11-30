@@ -42,7 +42,7 @@
 
         <steps>
             <step>
-                <cmd>Go to the <uicontrol>Edit Security Questions</uicontrol> page.</cmd>
+                <cmd>Go to the <xref href="https://www.ncsu.edu/uia" format="html" scope="external">Edit Security Questions</xref> page.</cmd>
             </step>
             <step>
                 <cmd>Enter your Unity ID and your default password, then select <uicontrol>Login</uicontrol>.</cmd>

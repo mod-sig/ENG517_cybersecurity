@@ -2,7 +2,7 @@
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
 <concept id="UNITY_C_what-is-a-unity-id">
     <title>What is a Unity ID?</title>
-    <shortdesc>All students and staff are assigned a Unity ID, which grants access to various digital services such as email.</shortdesc>
+    <shortdesc>All <ph audience="students">students</ph><ph audience="staff">staff members</ph> are assigned a Unity ID, which grants access to various digital services such as email.</shortdesc>
 
     <prolog>
         <author>Alice White</author>
