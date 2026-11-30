@@ -33,7 +33,7 @@
     <topicref href="VPN_T_connecting-to-the-nc-state-virtual-private-network.dita" audience="staff students"/>
   </topicref>
 
-  <topicref href="PASSWD_C_create-good-password.dita" locktitle="yes" navtitle="Passwords">
+  <topicref href="PASSWD_C_password-security.dita" locktitle="yes" navtitle="Passwords">
     <topicref href="PASSWD_T_creating-a-strong-password.dita"/>
     <topicref href="PASSWD_C_what-is-a-passphrase.dita"/>
     <topicref href="PASSWD_C_what-is-a-passkey.dita"/>
@@ -106,7 +106,7 @@
     <relrow>
       <relcell>
         <topicref href="UNITY_C_what-is-a-unity-id.dita"/>
-        <topicref href="PASSWD_C_create-good-password.dita"/>
+        <topicref href="PASSWD_C_password-security.dita"/>
         <topicref href="PASSWD_C_what-is-a-passkey.dita"/>
         <topicref href="PASSWD_C_what-is-a-passphrase.dita"/>
         <topicref href="MFA_C_what-is-MFA.dita"/>
