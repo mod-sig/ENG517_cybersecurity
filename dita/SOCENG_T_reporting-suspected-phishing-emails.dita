@@ -19,6 +19,11 @@
                 <cmd>On a computer, open the suspicious email.</cmd>
                 <info>
                     <note type="warning">Do not click any links inside the email or attempt to download any attachments from the email.</note>
+                </info>
+            </step>
+            <step>
+                <cmd>Click the <menucascade><uicontrol>More</uicontrol></menucascade> or <menucascade><uicontrol>⋮</uicontrol></menucascade> option in the top-right corner.</cmd>
+                <info>
                     <fig id="fig_report_phishing">
                         <title>Reporting a Suspected Phishing Email in Gmail</title>
                         <image href="images/report-phishing.png" placement="break">
@@ -27,9 +32,6 @@
                         <p>In an open Gmail message, (1) select the <uicontrol>More</uicontrol> or <uicontrol>⋮</uicontrol> icon in the upper-right corner of the message pane, then (2) select <uicontrol>Report phishing</uicontrol> from the menu.</p>
                     </fig>
                 </info>
-            </step>
-            <step>
-                <cmd>Click the <menucascade><uicontrol>More</uicontrol></menucascade> or <menucascade><uicontrol>⋮</uicontrol></menucascade> option in the top-right corner.</cmd>
             </step>
             <step>
                 <cmd>Select <menucascade><uicontrol>Report phishing</uicontrol></menucascade>.</cmd>
