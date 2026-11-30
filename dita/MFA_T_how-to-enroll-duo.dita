@@ -12,6 +12,11 @@
 
     <source format="html" href="https://it.poole.ncsu.edu/enrolling-in-duo/"
     scope="external"/>
+
+    <metadata>
+      <othermeta content="https://ced.ncsu.edu/college-resources/edit/2-factor-authentication/"
+                 name="secondary-source-duo-enroll"/>
+    </metadata>
   </prolog>
 
   <taskbody>
@@ -37,6 +42,62 @@
       <step>
         <cmd>Follow the on-screen instructions to complete the enrollment
         process.</cmd>
+
+        <substeps>
+          <substep>
+            <cmd>Click <uicontrol>Start setup</uicontrol> in Duo's welcome
+            screen to begin enrolling your device.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Select <uicontrol>Mobile phone</uicontrol> as the type of
+            device and click <uicontrol>Continue</uicontrol>.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Select your country from the drop-down list and enter your
+            phone number.</cmd>
+
+            <info><note>Use the number of the mobile device you’ll use when
+            logging in to a Duo-protected service.</note></info>
+          </substep>
+
+          <substep>
+            <cmd>Click <uicontrol>Continue</uicontrol>.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Choose your smartphone’s operating system and click
+            <uicontrol>Continue</uicontrol>.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Install Duo Mobile on your mobile device by following the
+            platform-specific instructions on your screen.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Return to the Duo enrollment window and click <uicontrol>I
+            have Duo Mobile installed</uicontrol>.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Activate Duo Mobile by scanning the barcode with the Duo
+            app’s built-in barcode scanner and click
+            <uicontrol>Continue</uicontrol>. Follow the platform specific
+            instructions for your device.</cmd>
+
+            <info><note>We strongly encourage you to set up a backup method in
+            case you forget or lose your phone. If you have a tablet, you can
+            go through the steps to install Duo Mobile on it and add that
+            device, or you can purchase a <xref format="html"
+            href="https://www.amazon.com/Yubico-Y-123-FIDO-U2F-Security/dp/B00NLKA0D8"
+            scope="external">U2F token</xref> that plugs into your computer.
+            We have a small number of tokens available on first-come,
+            first-served basis for people after they’ve
+            enrolled.</note></info>
+          </substep>
+        </substeps>
       </step>
     </steps>
   </taskbody>
